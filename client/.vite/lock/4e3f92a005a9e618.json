@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/shuvab./Documents/kth project/UX evaluation/kidnap2026-react/client",
+  "configFile": null,
+  "mode": "development",
+  "pid": 25358,
+  "startTime": "darwin:Thu Dec 31 12:40:23 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
